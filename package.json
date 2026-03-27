@@ -1,0 +1,28 @@
+{
+"name": "certly-backend",
+"version": "1.0.0",
+"description": "Backend for Certly exam prep platform (MS-203 ready)",
+"main": "src/server.js",
+"type": "module",
+"scripts": {
+"start": "node src/server.js",
+"dev": "nodemon src/server.js"
+},
+"keywords": [
+"certly",
+"ms-203",
+"fastify",
+"backend",
+"exam-prep"
+],
+"author": "",
+"license": "ISC",
+"dependencies": {
+"@fastify/cors": "^9.0.1",
+"dotenv": "^16.4.5",
+"fastify": "^4.28.1"
+},
+"devDependencies": {
+"nodemon": "^3.1.0"
+}
+}
